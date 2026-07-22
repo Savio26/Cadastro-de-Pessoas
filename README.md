@@ -1,53 +1,29 @@
-# Sistema de Verificação de Pares e Ímpares
+# 👥 Cadastro de Pessoas
 
-Projeto desenvolvido em Java para praticar os conceitos fundamentais da linguagem, como arrays, estruturas de repetição, condicionais e entrada de dados com `Scanner`.
+Programa em Java que permite cadastrar um número dinâmico de pessoas (nome e idade), calculando a média das idades e identificando a pessoa mais velha do grupo.
 
-## Tecnologias utilizadas
+## 📋 Funcionalidades
+
+- Cadastro de N pessoas (quantidade definida pelo usuário)
+- Armazenamento de nome e idade de cada pessoa
+- Cálculo da média de idades do grupo
+- Identificação da pessoa mais velha cadastrada
+
+## 🛠️ Tecnologias utilizadas
 
 - Java
-- IntelliJ IDEA
+- Classe `Scanner` para entrada de dados
+- Arrays para armazenamento de nomes e idades
 
-## Funcionalidades
+## 📚 Conceitos praticados
 
-- Solicita ao usuário a digitação de 5 números inteiros.
-- Armazena os números em um array.
-- Identifica a quantidade de números pares.
-- Identifica a quantidade de números ímpares.
-- Calcula a soma de todos os números informados.
-- Exibe todos os números digitados.
+- Estruturas de repetição (`for`)
+- Arrays paralelos (nome e idade)
+- Entrada de dados via `Scanner` (mistura de `nextInt()` e `nextLine()`)
+- Lógica de busca do maior valor em um array
+- Cálculo de média
 
-## Conceitos praticados
+## ⚠️ Observações
 
-- Arrays
-- Estrutura de repetição `for`
-- Estrutura condicional `if/else`
-- Operador módulo (`%`)
-- Entrada de dados com `Scanner`
-- Manipulação de arrays com `Arrays.toString()`
-- Acumuladores e contadores
-
-## Exemplo de execução
-
-```text
-=== Sistema de Verificação de Pares e Ímpares ===
-Por favor, digite 5 números:
-
-Por favor, digite o 1º número: 10
-Por favor, digite o 2º número: 5
-Por favor, digite o 3º número: 8
-Por favor, digite o 4º número: 3
-Por favor, digite o 5º número: 12
-
-Os números digitados são: [10, 5, 8, 3, 12]
-Quantidade de números ímpares digitados: 2
-Quantidade de números pares digitados: 3
-A soma de todos os números é: 38
-```
-
-## Objetivo
-
-Este projeto foi criado para reforçar os fundamentos da programação em Java por meio de um exercício prático envolvendo vetores, laços de repetição, operadores aritméticos e lógica de programação.
-
----
-
-Desenvolvido por **Sávio Ruan** durante os estudos de Java.
+- A média é calculada com divisão inteira, então pode haver arredondamento (ex: 25.66 aparece como 25).
+- Caso duas pessoas tenham a mesma idade máxima, o programa considera a primeira encontrada na ordem de cadastro.
